@@ -1,0 +1,12 @@
+2026-07-02 08:11:23 INFO Application started
+2026-07-02 08:11:29 INFO Loading customer profile id=1001
+2026-07-02 08:11:31 WARNING API response delayed endpoint=/customers
+2026-07-02 08:11:36 ERROR Database timeout for customer_id=1001
+2026-07-02 08:12:02 INFO Retry request started request_id=req-1001
+2026-07-02 08:12:09 INFO Retry request finished request_id=req-1001
+2026-07-02 09:03:15 ERROR Payment service unavailable order_id=5001
+2026-07-02 09:03:17 WARNING Payment retry scheduled order_id=5001
+2026-07-02 09:05:04 INFO Payment retry succeeded order_id=5001
+2026-07-02 10:42:55 CRITICAL Disk full on server app-node-03
+2026-07-02 10:43:10 INFO Cleanup task started
+2026-07-02 10:44:40 INFO Cleanup task finished
